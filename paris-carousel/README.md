@@ -21,6 +21,6 @@ Same social-card design as the other carousels in Barakah Homes navy, gold and c
 | 03 | Then we met the real *Paris.* | Dirty, smelly and **rusty.** | Nona on the tower platform |
 | 04 | We laughed so *hard.* | It was the **company** and the journey that made it worth it. | Selfie under the tower |
 | 05 | I was *six months pregnant* with my only daughter. | And I **missed** my company's yearly awards. | View from the tower |
-| 06 | Our dream came *true.* | Not because it was **perfect.** | Bench, tight crop, with Barakah Homes logo |
+| 06 | Our dream came *true.* | Paris was definitely not what we expected. *Haha.* Did we tell you we got robbed as well? That's another story for another day. | Bench, tight crop, with Barakah Homes logo |
 
 Markup in the headline strings: `*word*` = cursive, `**word**` = bold, `\n` = forced line break.

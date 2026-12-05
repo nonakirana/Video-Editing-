@@ -290,9 +290,9 @@ slide(5, "paris-view.jpg", (0.5, 0.3),
 
 slide(6, "paris-bench.jpg", (0.5, 0.1),
       "Our dream came *true.*",
-      "Not because it was **perfect.**",
-      card_h=520, hl_size=60, precrop=(300, 1000, 1333, 2000),
-      body="Because we kept going, together. Paris was dirty, smelly and rusty, and it was still worth the wait. What's your dream?",
+      "Paris was definitely not what we expected. *Haha.*",
+      card_h=520, hl_size=56, precrop=(300, 1000, 1333, 2000),
+      body="Did we tell you we got robbed as well? That's another story for another day.",
       footer="Follow @nonakirana for more.", cta=True)
 
 print("done")
