@@ -291,8 +291,9 @@ slide(5, "paris-view.jpg", (0.5, 0.3),
 slide(6, "paris-bench.jpg", (0.5, 0.1),
       "Our dream came *true.*",
       "Paris was definitely not what we expected. *Haha.*",
-      card_h=520, hl_size=56, precrop=(300, 1000, 1333, 2000),
-      body="Did we tell you we got robbed as well? That's another story for another day.",
+      card_h=490, hl_size=54, precrop=(300, 1000, 1333, 2000),
+      body="Did we tell you we got robbed as well? That's another story for another day.\nThe point is, we kept going for our dreams. To continue to be alongside each other while pursuing what we've always dreamed of. **What's your dream?**",
+      body_size=28,
       footer="Follow @nonakirana for more.", cta=True)
 
 print("done")
