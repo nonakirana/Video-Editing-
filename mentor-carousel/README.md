@@ -15,7 +15,7 @@ Instagram carousel for Nona Kirana / Barakah Homes on the challenges of being a 
 | 02 | The challenge: I want to give every single one of them my best | One-on-one coaching |
 | 03 | When I was a rookie: I was once the one in the chair | Listening in a team session |
 | 04 | I had to make mistakes in order to learn | Team at PropNex |
-| 05 | An inspiring mentor, and I don't fault him for my shortfalls | Team selfie in white |
+| 05 | Inspiring mentors, and I don't fault them for my shortfalls | Top 50 Achievers wall |
 | 06 | Heroes don't give themselves excuses | Speaking on stage |
 | 07 | Each associate has different needs; still learning | Small group at Barakah office |
 | 08 | But it won't stop me: here to change lives, not just close deals | Barakah Homes group photo |

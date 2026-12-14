@@ -6,7 +6,7 @@ Every coaching session, every late-night call, every deal that falls through at 
 
 When I was a rookie, I was the one in the chair. I learned almost everything the hard way. No shortcuts, no script for every situation. I made mistakes, plenty of them, and nobody could make them for me. Every one became a lesson I now get to pass on, so my people don't have to pay the same price.
 
-I was blessed with an inspiring mentor. And I don't fault him for my shortfalls. He gave me everything he could. What I did with it was always on me. Blaming him would have been easy. Owning it is what made me grow.
+I was blessed with inspiring mentors. And I don't fault them for my shortfalls. They inspired me to change my life and to become as successful as them. What I've achieved today is also partly thanks to their guidance and mentorship. Blaming them would have been easy. Owning it is what made me grow.
 
 Because heroes don't give themselves excuses. 💪🏽 Not when the market is slow. Not when it gets lonely. Not when nobody is clapping.
 

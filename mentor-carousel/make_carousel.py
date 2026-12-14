@@ -199,9 +199,9 @@ text_slide(4, "The honest truth", "I had to make mistakes in order to learn.",
     photo_strip="propnex-team.jpg", strip_h=600, focus=(0.5, 0.55), bg=CREAM, hl_size=66, body_size=30)
 
 # 05 — the mentor
-text_slide(5, "Grateful, always", "I had an inspiring mentor. And I don't fault him for my shortfalls.",
-    "He gave me everything he could. What I did with it was always on me. Blaming him would have been easy. Owning it is what made me grow.",
-    photo_strip="team-white.jpg", strip_h=580, focus=(0.5, 0.4), hl_size=62, body_size=30)
+text_slide(5, "Grateful, always", "I had inspiring mentors. And I don't fault them for my shortfalls.",
+    "They inspired me to change my life and to become as successful as them. What I've achieved today is also partly thanks to their guidance and mentorship. Blaming them would have been easy. Owning it is what made me grow.",
+    photo_strip="top-achievers.jpg", strip_h=620, focus=(0.5, 0.2), hl_size=62, body_size=30)
 
 # 06 — heroes
 photo_slide(6, "stage-talk.jpg", "Because",
