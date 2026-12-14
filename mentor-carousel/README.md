@@ -1,4 +1,4 @@
-# Mentor carousel: "We give our best. It never seems enough."
+# Mentor carousel: "You give everything. And it still never feels like enough."
 
 Instagram carousel for Nona Kirana / Barakah Homes on the challenges of being a mentor.
 
@@ -11,12 +11,12 @@ Instagram carousel for Nona Kirana / Barakah Homes on the challenges of being a 
 
 | # | Slide | Photo |
 |---|-------|-------|
-| 01 | Cover: We give our best. It never seems enough. | NKD lecture, 2022 |
-| 02 | The challenge: every session, I want to give them everything | Zoom session (smiling) |
-| 03 | When I was a rookie: I learned a lot of things the hard way | Studio desk, red hijab |
-| 04 | I had to make mistakes in order to learn | — |
-| 05 | An inspiring mentor, and I don't fault him for my shortfalls | — |
-| 06 | Heroes don't give themselves excuses | ERA bus ad |
-| 07 | Each associate has different needs; still learning | Zoom session (explaining) |
-| 08 | But it won't stop me: changing lives is the whole point | SOLD handover |
-| 09 | The mission: grow people, rise together | Zoom with the team |
+| 01 | Cover: You give everything. And it still never feels like enough. | Teaching at the whiteboard |
+| 02 | The challenge: I want to give every single one of them my best | One-on-one coaching |
+| 03 | When I was a rookie: I was once the one in the chair | Listening in a team session |
+| 04 | I had to make mistakes in order to learn | Team at PropNex |
+| 05 | An inspiring mentor, and I don't fault him for my shortfalls | Team selfie in white |
+| 06 | Heroes don't give themselves excuses | Speaking on stage |
+| 07 | Each associate has different needs; still learning | Small group at Barakah office |
+| 08 | But it won't stop me: here to change lives, not just close deals | Barakah Homes group photo |
+| 09 | The mission: grow people, rise together | Gala night |

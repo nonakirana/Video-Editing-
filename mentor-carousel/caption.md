@@ -1,19 +1,21 @@
 # Instagram caption
 
-Can I be honest about something? As a mentor, I always want to give my best. And some nights, it still doesn't feel like enough. 🤍
+Nobody tells you this part about being a mentor: you can give everything you have, and some nights it still won't feel like enough. 🤍
 
-When I was a rookie, I learned a lot of things the hard way. No shortcuts, no script for every situation. I made mistakes, plenty of them, and every single one taught me something I now get to pass on.
+Every coaching session, every late-night call, every deal that falls through at the last minute, I pour my whole heart in. And still I lie awake asking: did I do enough for them today?
 
-I was blessed with an inspiring mentor. And I don't fault him for my shortfalls. He gave me what he could. What I did with it was on me.
+When I was a rookie, I was the one in the chair. I learned almost everything the hard way. No shortcuts, no script for every situation. I made mistakes, plenty of them, and nobody could make them for me. Every one became a lesson I now get to pass on, so my people don't have to pay the same price.
 
-Because heroes don't give themselves excuses. 💪🏽
+I was blessed with an inspiring mentor. And I don't fault him for my shortfalls. He gave me everything he could. What I did with it was always on me. Blaming him would have been easy. Owning it is what made me grow.
 
-Now I'm on the other side of the table, and I'm learning that every associate has different needs. Some need a push. Some need a pause. Some need a plan, and some just need someone who believes in them before they believe in themselves. I'm still learning to cater to every single one, and I won't pretend I've got it all figured out.
+Because heroes don't give themselves excuses. 💪🏽 Not when the market is slow. Not when it gets lonely. Not when nobody is clapping.
 
-But it won't stop me from wanting to change lives, and to grow people who rise together with me.
+Now I'm on the other side of the table, and I'm learning that every associate has different needs. Some need a push. Some need a pause. Some need a plan, and some just need someone who believes in them before they believe in themselves. I'm still learning to cater to every single one, and I won't pretend I've figured it all out.
 
-To every mentor who feels it's never enough: keep showing up.
-To every associate still finding their feet: I'm still learning too. Let's rise together. 🌱
+But it won't stop me. I'm not here just to close deals. I'm here to change lives, and to grow people who rise together with me.
+
+To every mentor who feels it's never enough: it matters more than you know. Keep showing up.
+To every associate still finding their feet: I'm still learning too. Let's rise, together. 🌱
 
 Who was the mentor who shaped you? Tag them below 👇🏽
 
@@ -24,6 +26,5 @@ Who was the mentor who shaped you? Tag them below 👇🏽
 ## Posting notes
 
 - Format: 9 slides, 1080×1350 (4:5 portrait), post in order 01 → 09.
-- Alt text for the first slide: "Nona Kirana speaking to a room of associates in front of a screen reading Nona Kirana Division, NKD Lecture. Text: We give our best. It never seems enough."
+- Alt text for the first slide: "Nona Kirana teaching a property timeline on a digital whiteboard. Text: You give everything. And it still never feels like enough."
 - Suggested first comment: "Mentors, what's the hardest part of the role for you? I'll go first: knowing every associate needs something different. 🤍"
-- Slide 08 uses the SOLD photo with the clients' faces already covered by emoji stickers, as in the original story.

@@ -23,8 +23,7 @@ SANS_B = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = lambda n: os.path.join(HERE, "photos", n)
 # Pre-crop boxes: these photos carry baked-in story text/bands we don't want on a slide.
-PRECROP = {"sold.jpg": (0, 66, 1320, 1052),      # drop the grey story bands
-           "bus-ad.jpg": (0, 12, 927, 1090)}
+PRECROP = {}
 def load(n):
     im = Image.open(P(n))
     return im.crop(PRECROP[n]) if n in PRECROP else im
@@ -128,11 +127,11 @@ def photo_slide(n, photo, kicker, headline, body=None, focus=(0.5, 0.4), hl_size
     save(img, n)
 
 # ---------- text slide: solid bg, big statement ----------
-def text_slide(n, kicker, headline, body=None, bg=NAVY, hl_size=84, photo_strip=None, strip_h=440, focus=(0.5, 0.35)):
+def text_slide(n, kicker, headline, body=None, bg=NAVY, hl_size=84, photo_strip=None, strip_h=440, focus=(0.5, 0.35), body_size=32):
     img = Image.new("RGBA", (W, H), bg + (255,))
     d = ImageDraw.Draw(img)
     dark = bg == NAVY
-    fk, fh, fb = font(SANS_B, 26), font(SERIF, hl_size), font(SANS, 32)
+    fk, fh, fb = font(SANS_B, 26), font(SERIF, hl_size), font(SANS, body_size)
     y = 150
     if photo_strip:
         ph = cover_crop(load(photo_strip), W - 128, strip_h, focus)
@@ -142,7 +141,7 @@ def text_slide(n, kicker, headline, body=None, bg=NAVY, hl_size=84, photo_strip=
     else:
         block = 76 + len(wrap(d, headline, fh, W - 128)) * round(hl_size * 1.1)
         if body:
-            block += 30 + len(wrap(d, body, fb, W - 128)) * round(32 * 1.4)
+            block += 30 + len(wrap(d, body, fb, W - 128)) * round(body_size * 1.4)
         y = (H - block) // 2 - 20
     d.text((64, y), kicker.upper(), font=fk, fill=GOLD); y += 40
     gold_rule(d, 64, y); y += 36
@@ -155,83 +154,86 @@ def text_slide(n, kicker, headline, body=None, bg=NAVY, hl_size=84, photo_strip=
 
 # ================= SLIDES =================
 
-# 01 — cover: lecture photo, fading into navy, text below
+# 01 — cover: teaching at the whiteboard, fading into navy, text below
 img = Image.new("RGBA", (W, H), NAVY + (255,))
-PH = 760
-ph = cover_crop(load("nkd-lecture.jpg"), W, PH, (0.5, 0.33))
+PH = 720
+ph = cover_crop(load("whiteboard.jpg"), W, PH, (0.5, 0.42))
 img.paste(ph, (0, 0))
 fade = Image.new("RGBA", (W, H), NAVY + (0,))
 fd = ImageDraw.Draw(fade)
-fd.rectangle((0, 0, W, PH), fill=NAVY + (35,))
+fd.rectangle((0, 0, W, PH), fill=NAVY + (25,))
 for i in range(170):
-    fd.line((0, PH - 170 + i, W, PH - 170 + i), fill=NAVY + (35 + int(220 * (i / 170) ** 1.3),))
+    fd.line((0, PH - 170 + i, W, PH - 170 + i), fill=NAVY + (25 + int(230 * (i / 170) ** 1.3),))
 img = Image.alpha_composite(img, fade)
 d = ImageDraw.Draw(img)
 fk = font(SANS_B, 26)
 y = PH - 30
-d.text((64, y), "THE PART NOBODY TALKS ABOUT", font=fk, fill=GOLD)
+d.text((64, y), "THE PART OF MENTORING NOBODY TALKS ABOUT", font=fk, fill=GOLD)
 sw = "SWIPE  →"
-d.text((W - 64 - d.textlength(sw, font=fk), y), sw, font=fk, fill=GOLD); y += 40
+y += 40
 gold_rule(d, 64, y); y += 32
-fh = font(SERIF, 84)
-for line in ["We give our best.", "It never seems", "enough."]:
-    d.text((64, y), line, font=fh, fill=WHITE); y += round(84 * 1.04)
-y += 24
-draw_par(d, "The honest challenges of being a mentor, and why I'm not stopping.", font(SANS, 30), 64, y, W - 128, MUTED, lh=1.35)
-footer(d, 1)
+fh = font(SERIF, 80)
+for line in ["You give everything.", "And it still never", "feels like enough."]:
+    d.text((64, y), line, font=fh, fill=WHITE); y += round(80 * 1.05)
+y += 22
+y = draw_par(d, "An honest letter about the weight of growing people, the mentor who shaped me, and why I refuse to stop.",
+             font(SANS, 30), 64, y, W - 128, MUTED, lh=1.35)
+d.text((W - 64 - d.textlength(sw, font=fk), H - 72), sw, font=fk, fill=GOLD)
+d.text((64, H - 70), f"01 / {TOTAL:02d}", font=font(SANS, 22), fill=MUTED)
 save(img, 1)
 
-# 02 — the weight of it
-text_slide(2, "The challenge", "Every session, I want to give them everything.",
-    "Every call, every class, every late-night message. And still, some nights I ask myself: was it enough?",
-    photo_strip="zoom-smile.jpg", strip_h=600, focus=(0.75, 0.5), bg=CREAM, hl_size=68)
+# 02 — the challenge
+photo_slide(2, "one-on-one.jpg", "The challenge",
+    "I want to give every single one of them my best.",
+    "Every coaching session, every late-night call, every deal that falls through at the last minute. I pour in everything I have. And still, some nights I lie awake asking: did I do enough for them today?",
+    focus=(0.5, 0.2), hl_size=66, body_size=30)
 
 # 03 — rookie days
-text_slide(3, "When I was a rookie", "I learned a lot of things the hard way.",
-    "No shortcuts. No script for every situation. Just showing up, trying, and figuring it out as I went.",
-    photo_strip="studio-desk.jpg", strip_h=560, focus=(0.5, 0.4), hl_size=72)
+text_slide(3, "When I was a rookie", "I was once the one in the chair, learning everything the hard way.",
+    "No shortcuts. No script for every situation. Just showing up, sitting in the room, listening, trying, failing, and figuring it out one hard lesson at a time.",
+    photo_strip="listening.jpg", strip_h=660, focus=(0.5, 0.3), hl_size=62, body_size=30)
 
 # 04 — mistakes
-text_slide(4, "The honest part", "I had to make mistakes in order to learn.",
-    "Lost deals. Wrong calls. Moments I wish I could redo. Every one of them became a lesson I now get to pass on.",
-    bg=CREAM, hl_size=96)
+text_slide(4, "The honest truth", "I had to make mistakes in order to learn.",
+    "Lost deals. Wrong calls. Conversations I wish I could redo. Nobody could make those mistakes for me. Every one became a lesson I now get to pass on, so my people don't have to pay the same price.",
+    photo_strip="propnex-team.jpg", strip_h=600, focus=(0.5, 0.55), bg=CREAM, hl_size=66, body_size=30)
 
 # 05 — the mentor
-text_slide(5, "Grateful", "I had an inspiring mentor. And I don't fault him for my shortfalls.",
-    "He gave me what he could. What I did with it was on me.",
-    hl_size=86)
+text_slide(5, "Grateful, always", "I had an inspiring mentor. And I don't fault him for my shortfalls.",
+    "He gave me everything he could. What I did with it was always on me. Blaming him would have been easy. Owning it is what made me grow.",
+    photo_strip="team-white.jpg", strip_h=580, focus=(0.5, 0.4), hl_size=62, body_size=30)
 
-# 06 — heroes (bus ad, full bleed)
-photo_slide(6, "bus-ad.jpg", "Because",
+# 06 — heroes
+photo_slide(6, "stage-talk.jpg", "Because",
     "Heroes don't give themselves excuses.",
-    None, focus=(0.5, 0.3), hl_size=92)
+    "Not when the market is slow. Not when it gets lonely. Not when nobody is clapping. You stand up, you take ownership, and you keep going.",
+    focus=(0.5, 0.3), hl_size=84, body_size=30)
 
 # 07 — every associate is different
-photo_slide(7, "zoom-explaining.jpg", "Still learning",
-    "Each associate has different needs.",
-    "Some need a push. Some need a pause. Some need a plan, some just need someone to believe in them. I'm still learning to cater to every single one.",
-    focus=(1.0, 0.35), hl_size=72, body_size=31)
+text_slide(7, "Still learning", "Each associate has different needs.",
+    "Some need a push. Some need a pause. Some need a plan, and some just need someone who believes in them before they believe in themselves. I'm still learning to cater to every single one, and I won't pretend I've figured it all out.",
+    photo_strip="small-group.jpg", strip_h=580, focus=(0.5, 0.4), bg=CREAM, hl_size=68, body_size=30)
 
-# 08 — sold / why I do it
-text_slide(8, "But it won't stop me", "Changing lives is the whole point.",
-    "Every keys handover, every first deal, every associate who finally believes in themselves. That's why I keep showing up.",
-    photo_strip="sold.jpg", strip_h=620, focus=(0.3, 0.85), bg=CREAM, hl_size=72)
+# 08 — but it won't stop me
+text_slide(8, "But it won't stop me", "I'm here to change lives. Not just close deals.",
+    "Every first sale, every family handed their keys, every associate who finally sees what they're capable of. That's the reason I keep showing up, even on the days it doesn't feel like enough.",
+    photo_strip="barakah-group.jpg", strip_h=600, focus=(0.5, 0.45), hl_size=66, body_size=30)
 
 # 09 — closing
-img = Image.new("RGBA", (W, H), NAVY + (255,))
+img = Image.new("RGBA", (W, H), CREAM + (255,))
 d = ImageDraw.Draw(img)
-ph = cover_crop(load("zoom-team.jpg"), W - 128, 520, (0.5, 0.45))
+ph = cover_crop(load("gala.jpg"), W - 128, 520, (0.5, 0.74))
 img.paste(ph, (64, 90))
 d.rectangle((64, 90, W - 64, 610), outline=GOLD, width=4)
-y = 680
+y = 670
 d.text((64, y), "THE MISSION", font=font(SANS_B, 26), fill=GOLD); y += 40
 gold_rule(d, 64, y); y += 34
-y = draw_par(d, "Grow people. Rise together.", font(SERIF, 80), 64, y, W - 128, WHITE, lh=1.08)
-y += 26
-y = draw_par(d, "To every mentor who feels it's never enough: keep showing up. To every associate still finding their feet: I'm still learning too. Let's rise together.",
-             font(SANS, 31), 64, y, W - 128, MUTED, lh=1.35)
-lh = logo(img, "barakah-logo.png", 64, H - 215, 110, white=True)
-logo(img, "propnex-logo.png", 64 + 110 + 36, H - 215 + lh // 2 - 20, 190, white=True)
-footer(d, 9)
+y = draw_par(d, "Grow people. Rise together.", font(SERIF, 78), 64, y, W - 128, NAVY, lh=1.08)
+y += 24
+y = draw_par(d, "To every mentor who feels it's never enough: it matters more than you know. Keep showing up. To every associate still finding their feet: I'm still learning too. Let's rise, together.",
+             font(SANS, 30), 64, y, W - 128, (90, 90, 90), lh=1.35)
+lh = logo(img, "barakah-logo.png", 64, H - 215, 110)
+logo(img, "propnex-logo.png", 64 + 110 + 36, H - 215 + lh // 2 - 20, 190)
+footer(d, 9, dark_bg=False)
 save(img, 9)
 print("done")
