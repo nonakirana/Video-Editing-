@@ -1,0 +1,344 @@
+[
+ {
+  "s": 0.0,
+  "e": 1.6,
+  "t": "Positif atau negatif,",
+  "k": []
+ },
+ {
+  "s": 1.68,
+  "e": 3.3,
+  "t": "ini semua sebenarnya pendapat.",
+  "k": [
+   "pendapat"
+  ]
+ },
+ {
+  "s": 7.8,
+  "e": 9.1,
+  "t": "Hanya dua benda saja",
+  "k": []
+ },
+ {
+  "s": 9.1,
+  "e": 10.7,
+  "t": "yang fakta.",
+  "k": [
+   "fakta"
+  ]
+ },
+ {
+  "s": 10.88,
+  "e": 12.5,
+  "t": "Iaitu malam, siang,",
+  "k": [
+   "malam",
+   "siang"
+  ]
+ },
+ {
+  "s": 12.6,
+  "e": 14.1,
+  "t": "hidup atau mati.",
+  "k": [
+   "hidup",
+   "mati"
+  ]
+ },
+ {
+  "s": 14.46,
+  "e": 16.3,
+  "t": "Malam, siang.",
+  "k": [
+   "malam",
+   "siang"
+  ]
+ },
+ {
+  "s": 16.3,
+  "e": 18.4,
+  "t": "Sebesar mall di Dubai,",
+  "k": []
+ },
+ {
+  "s": 18.6,
+  "e": 20.1,
+  "t": "dia menyalakan lampu.",
+  "k": []
+ },
+ {
+  "s": 20.34,
+  "e": 22.1,
+  "t": "Tapi kalau luar malam, tetap malam.",
+  "k": [
+   "malam"
+  ]
+ },
+ {
+  "s": 22.2,
+  "e": 23.8,
+  "t": "Jadi itu fakta.",
+  "k": [
+   "fakta"
+  ]
+ },
+ {
+  "s": 24.0,
+  "e": 25.9,
+  "t": "Besarnya gajah, kecilnya semut.",
+  "k": [
+   "gajah",
+   "semut"
+  ]
+ },
+ {
+  "s": 25.96,
+  "e": 28.9,
+  "t": "Kalau dia mati, tak ada siapa boleh hidupkan balik.",
+  "k": [
+   "mati"
+  ]
+ },
+ {
+  "s": 29.9,
+  "e": 31.3,
+  "t": "Hebat mana pun, tak boleh hidup.",
+  "k": [
+   "hidup"
+  ]
+ },
+ {
+  "s": 31.3,
+  "e": 33.9,
+  "t": "Doktor hebat mana pun tak akan hidupkan balik.",
+  "k": []
+ },
+ {
+  "s": 34.6,
+  "e": 36.0,
+  "t": "Gajah dan semut, dah mati.",
+  "k": [
+   "mati",
+   "gajah",
+   "semut"
+  ]
+ },
+ {
+  "s": 36.02,
+  "e": 36.85,
+  "t": "So that's factual.",
+  "k": [
+   "factual"
+  ]
+ },
+ {
+  "s": 36.86,
+  "e": 38.6,
+  "t": "Hidup, mati. Malam, siang.",
+  "k": [
+   "malam",
+   "siang",
+   "hidup",
+   "mati"
+  ]
+ },
+ {
+  "s": 39.38,
+  "e": 40.3,
+  "t": "The rest",
+  "k": []
+ },
+ {
+  "s": 40.3,
+  "e": 41.5,
+  "t": "is perspective.",
+  "k": [
+   "perspective"
+  ]
+ },
+ {
+  "s": 41.52,
+  "e": 43.96,
+  "t": "The rest you hear from others",
+  "k": []
+ },
+ {
+  "s": 43.96,
+  "e": 44.8,
+  "t": "is opinions.",
+  "k": [
+   "opinions"
+  ]
+ },
+ {
+  "s": 44.8,
+  "e": 46.2,
+  "t": "Even from us,",
+  "k": []
+ },
+ {
+  "s": 46.26,
+  "e": 49.4,
+  "t": "trying to guide, teach...",
+  "k": []
+ },
+ {
+  "s": 50.7,
+  "e": 52.4,
+  "t": "All opinions.",
+  "k": [
+   "opinions"
+  ]
+ },
+ {
+  "s": 53.64,
+  "e": 55.38,
+  "t": "So if you have decided",
+  "k": [
+   "decided"
+  ]
+ },
+ {
+  "s": 55.38,
+  "e": 56.78,
+  "t": "who to listen to,",
+  "k": [
+   "listen"
+  ]
+ },
+ {
+  "s": 56.78,
+  "e": 58.6,
+  "t": "who to be mentored by,",
+  "k": [
+   "mentored"
+  ]
+ },
+ {
+  "s": 59.0,
+  "e": 60.2,
+  "t": "follow.",
+  "k": [
+   "follow"
+  ]
+ },
+ {
+  "s": 60.86,
+  "e": 62.56,
+  "t": "Of course, a lot of things can be questioned.",
+  "k": []
+ },
+ {
+  "s": 62.56,
+  "e": 63.4,
+  "t": "We will answer.",
+  "k": []
+ },
+ {
+  "s": 63.4,
+  "e": 65.6,
+  "t": "But if you get opinions from other people,",
+  "k": [
+   "opinions"
+  ]
+ },
+ {
+  "s": 65.6,
+  "e": 67.9,
+  "t": "it will just cloud your mind.",
+  "k": []
+ },
+ {
+  "s": 68.24,
+  "e": 69.5,
+  "t": "And it becomes what?",
+  "k": []
+ },
+ {
+  "s": 69.56,
+  "e": 69.9,
+  "t": "Noise.",
+  "k": [
+   "noise"
+  ]
+ },
+ {
+  "s": 69.9,
+  "e": 72.0,
+  "t": "And it will affect what?",
+  "k": []
+ },
+ {
+  "s": 73.08,
+  "e": 74.1,
+  "t": "Your esteem.",
+  "k": [
+   "esteem"
+  ]
+ },
+ {
+  "s": 74.12,
+  "e": 75.8,
+  "t": "Your esteem to just move forward,",
+  "k": [
+   "esteem",
+   "forward"
+  ]
+ },
+ {
+  "s": 75.8,
+  "e": 77.44,
+  "t": "to just wake up tomorrow morning",
+  "k": []
+ },
+ {
+  "s": 77.44,
+  "e": 78.9,
+  "t": "and do something that's right",
+  "k": [
+   "right"
+  ]
+ },
+ {
+  "s": 78.9,
+  "e": 80.0,
+  "t": "in our opinion.",
+  "k": []
+ },
+ {
+  "s": 81.0,
+  "e": 83.36,
+  "t": "I think this is a very good point",
+  "k": []
+ },
+ {
+  "s": 83.36,
+  "e": 84.44,
+  "t": "to remind,",
+  "k": []
+ },
+ {
+  "s": 84.44,
+  "e": 86.2,
+  "t": "especially those who just joined,",
+  "k": [
+   "joined"
+  ]
+ },
+ {
+  "s": 86.2,
+  "e": 88.8,
+  "t": "not to question your life choices.",
+  "k": [
+   "choices"
+  ]
+ },
+ {
+  "s": 88.8,
+  "e": 89.9,
+  "t": "Right?",
+  "k": [
+   "right"
+  ]
+ }
+]
